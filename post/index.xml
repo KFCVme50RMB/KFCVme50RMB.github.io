@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+    <channel>
+        <title>Posts on 理塘王</title>
+        <link>https://KFCVme50RMB.github.io/post/</link>
+        <description>Recent content in Posts on 理塘王</description>
+        <generator>Hugo -- gohugo.io</generator>
+        <language>zh-cn</language>
+        <copyright>Example Person</copyright>
+        <lastBuildDate>Sun, 19 Oct 2025 01:43:11 +0800</lastBuildDate><atom:link href="https://KFCVme50RMB.github.io/post/index.xml" rel="self" type="application/rss+xml" /><item>
+        <title>丁真教你玩小艾</title>
+        <link>https://KFCVme50RMB.github.io/p/%E4%B8%81%E7%9C%9F%E6%95%99%E4%BD%A0%E7%8E%A9%E5%B0%8F%E8%89%BE/</link>
+        <pubDate>Sun, 19 Oct 2025 01:43:11 +0800</pubDate>
+        
+        <guid>https://KFCVme50RMB.github.io/p/%E4%B8%81%E7%9C%9F%E6%95%99%E4%BD%A0%E7%8E%A9%E5%B0%8F%E8%89%BE/</guid>
+        <description>&lt;p&gt;小艾同学是理塘王丁真自主编写的一套自动化懒人YYS爬虫脚本，旨在解放双手，从而有时间去抽瑞克五代&lt;/p&gt;
+&lt;p&gt;1.支持mumu以及桌面版&lt;/p&gt;
+&lt;p&gt;​2.Python脚本的写法（市面上大多脚本都是易语言）&lt;/p&gt;
+&lt;p&gt;​3.绘卷功能（k28➕智障突破）&lt;/p&gt;
+&lt;h2 id=&#34;缺点非本地截图响应较慢功能项点击一下即可&#34;&gt;​4.单点循环（爬塔单点一个坐标）
+​
+​缺点:非本地截图，响应较慢，功能项点击一下即可
+&lt;/h2&gt;&lt;p&gt;正文项：&lt;/p&gt;
+&lt;p&gt;一.MUMU模拟器的设置&lt;/p&gt;
+&lt;p&gt;性能设置：&lt;/p&gt;
+&lt;p&gt;显卡渲染模式: DirectX 模式&lt;/p&gt;
+&lt;p&gt;性能配置: 中性能（看个人配置）&lt;/p&gt;
+&lt;p&gt;显存使用策略: 画面表现更好&lt;/p&gt;
+&lt;p&gt;显示设置：&lt;/p&gt;
+&lt;p&gt;分辨率设置: 宽1280, 高720, DPI180&lt;/p&gt;
+&lt;p&gt;因为某些不可抗力，游戏中的各类环境皮肤均不可使用，请切换为原本皮肤&lt;/p&gt;
+&lt;p&gt;桌面版无所谓&lt;/p&gt;
+&lt;hr&gt;
+&lt;p&gt;二.使用说明&lt;/p&gt;
+&lt;p&gt;1.选择好对应的模拟器或者桌面版后，可调节值为0.35的响应秒数&amp;mdash;&amp;ndash;窗口名称&amp;mdash;-等待时间&lt;/p&gt;
+&lt;p&gt;2.点击窗口校对，使窗口移动到默认位置&amp;mdash;-窗口校对&lt;/p&gt;
+&lt;p&gt;3.绘卷功能需要勾选最后链接设置中的  困难28结界清理选项，检测到突破券满足30后会自动去突破，循环往复&amp;mdash;-困难-28&lt;/p&gt;
+&lt;p&gt;4.结界突破为智障模式，不会进行57级循环，等待优化&lt;/p&gt;
+&lt;p&gt;5.通用点击功能会一直在一个点进行点击，请及时调节等待时间，以免被物理检测&lt;/p&gt;
+&lt;p&gt;6.暂停使用或者想要关闭程序请点击清理残留&lt;/p&gt;
+&lt;p&gt;丁真小艾下载地址:https://www.123684.com/s/iZouTd-WSxpH&lt;/p&gt;
+&lt;p&gt;该软件仅用于开发测试使用，不得用于任何违法用途，下载后请与24小时内删除！&lt;/p&gt;
+</description>
+        </item>
+        
+    </channel>
+</rss>
